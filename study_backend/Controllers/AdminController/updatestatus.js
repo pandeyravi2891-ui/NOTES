@@ -1,5 +1,5 @@
 
-const Upload = require("../../Models/Upload");
+const Upload = require("../../Models/upload");
 
 const update_approved = async (req, res) => {
     try {
