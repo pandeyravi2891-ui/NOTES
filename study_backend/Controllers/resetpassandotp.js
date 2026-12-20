@@ -2,7 +2,7 @@ const crypto = require("crypto");
 const User = require("../Models/user");
 const bcrypt = require("bcrypt");
 const redis = require("../Config/redis");
-const emailQueue = require("../Queues/emailQueue");
+const emailQueue = require("../queues/emailQueue");
 
 const forgototp = async (req, res) => {
     try {

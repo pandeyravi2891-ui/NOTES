@@ -7,7 +7,7 @@ const { OAuth2Client } = require("google-auth-library");
 
 const User = require("../Models/user");
 const redis = require("../Config/redis");
-const emailQueue = require("../Queues/emailQueue");
+const emailQueue = require("../queues/emailQueue");
 
 // Google OAuth Client
 const googleClient = new OAuth2Client(
@@ -158,7 +158,7 @@ const signup = async (req, res) => {
         }
 
         // Check existing user
-        const existingUser = await User.findOne({ cleanEmail });
+        const existingUser = await User.findOne({ email : cleanEmail });
 
         if (existingUser) {
             return res.status(409).json({

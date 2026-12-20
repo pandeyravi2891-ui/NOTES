@@ -1,5 +1,5 @@
-const User = require("../Models/User");
-const Upload = require("../Models/Upload");
+const User = require("../Models/user");
+const Upload = require("../Models/upload");
 
 // Add / Remove Bookmark
 const toggleBookmark = async (req, res) => {

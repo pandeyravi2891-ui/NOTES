@@ -42,6 +42,14 @@ app.get("/", (req, res) => {
     res.send(`<h1>BACKEND API IS RUNNING ON PORT ${PORT}</h1>`);
 });
 
+// Health Check
+app.get("/health", (req, res) => {
+    res.status(200).json({
+        success: true,
+        message: "CampusNotes Backend is Healthy"
+    });
+});
+
 // 404 handler
 app.use((req, res) => {
     res.status(404).json({
