@@ -1,8 +1,12 @@
+
 require("dotenv").config();
 
 const app = require("./app");
 const { connect } = require("./Config/database");
 const redis = require("./Config/redis");
+
+// Start Email Worker
+require("./workers/emailWorker");
 
 const PORT = process.env.PORT || 3000;
 
